@@ -35,7 +35,29 @@ END;
 - Display the greater number using `DBMS_OUTPUT.PUT_LINE`.
 
 **Expected Output:**  
-Greater number is: 80
+Greater number is: 80 
+## Program
+```
+DECLARE
+    n NUMBER := 10;     -- Value of N
+    i NUMBER := 1;      -- Counter variable
+    sum NUMBER := 0;    -- Initialize sum
+BEGIN
+    WHILE i <= n LOOP
+        sum := sum + i; -- Add current number to sum
+        i := i + 1;     -- Increment counter
+    END LOOP;
+
+    DBMS_OUTPUT.PUT_LINE('Sum of first ' || n || ' natural numbers is: ' || sum);
+END;
+
+
+```
+## Output
+
+
+<img width="515" height="106" alt="644177952-a88601cc-ed14-44ee-a351-503bc6e44259" src="https://github.com/user-attachments/assets/df6c17c5-a180-467d-b4d4-57524e290beb" />
+
 
 ---
 
@@ -48,7 +70,33 @@ Greater number is: 80
 - Display the result using `DBMS_OUTPUT.PUT_LINE`.
 
 **Expected Output:**  
-Sum of first 10 natural numbers is: 55
+Sum of first 10 natural numbers is: 55 
+## Program
+```
+DECLARE
+    n NUMBER := 10;     -- Value of N
+    i NUMBER := 1;      -- Counter variable
+    sum NUMBER := 0;    -- Initialize sum
+BEGIN
+    WHILE i <= n LOOP
+        sum := sum + i; -- Add current number to sum
+        i := i + 1;     -- Increment counter
+    END LOOP;
+
+    DBMS_OUTPUT.PUT_LINE('Sum of first ' || n || ' natural numbers is: ' || sum);
+END;
+
+
+```
+
+## Output
+
+
+
+<img width="570" height="112" alt="644178201-e4ee6cd5-6e60-425d-85d3-770705b98928" src="https://github.com/user-attachments/assets/b1f454ee-74de-4a52-8355-58a2e487dbe7" />
+
+
+
 
 ---
 
@@ -62,7 +110,42 @@ Sum of first 10 natural numbers is: 55
 
 **Expected Output:**  
 n = 7  
-Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
+Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8 
+
+## Program
+
+```
+SET SERVEROUTPUT ON;
+DECLARE
+    num NUMBER := &n;
+    a NUMBER := 0;
+    b NUMBER := 1;
+    c NUMBER;
+    i NUMBER := 3;
+BEGIN
+    DBMS_OUTPUT.PUT_LINE('n = ' || num);
+    DBMS_OUTPUT.PUT('Fibonacci sequence: ' || a || ', ' || b);
+
+    WHILE i <= num LOOP
+        c := a + b;
+        DBMS_OUTPUT.PUT(', ' || c);
+        a := b;
+        b := c;
+        i := i + 1;
+    END LOOP;
+
+    DBMS_OUTPUT.NEW_LINE;
+END;
+
+
+```
+
+## Output 
+
+
+
+<img width="317" height="116" alt="644179350-cea79cf5-fcdb-4166-a7da-1eb4fa66daa3" src="https://github.com/user-attachments/assets/da0cd2a3-e9ae-40c4-8547-de0855fbf2f7" />
+
 
 ---
 
@@ -77,6 +160,33 @@ Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
 n = 1535  
 Reversed number is 5351
 
+## Program
+
+```
+DECLARE
+    n NUMBER := 1535;
+    remainder NUMBER;
+    reverse_num NUMBER := 0;
+BEGIN
+    WHILE n > 0 LOOP
+        remainder := MOD(n,10);
+        reverse_num := reverse_num * 10 + remainder;
+        n := TRUNC(n/10);
+    END LOOP;
+
+    DBMS_OUTPUT.PUT_LINE('Reversed number is ' || reverse_num);
+END;
+
+```
+
+## Output
+
+
+
+<img width="306" height="106" alt="644179951-913ac743-7ebe-4683-9785-a9cb6c125548" src="https://github.com/user-attachments/assets/734c4eb5-3c0a-481d-89cb-b485720cf2d7" />
+
+
+
 ---
 
 ## 5. Write a PL/SQL program to find the largest of three numbers
@@ -89,6 +199,36 @@ Reversed number is 5351
 **Expected Output:**  
 a = 10, b = 9, c = 15  
 Largest of three number is 15
+
+
+## Program
+```
+DECLARE
+    a NUMBER := 10;
+    b NUMBER := 9;
+    c NUMBER := 15;
+BEGIN
+    IF a > b AND a > c THEN
+        DBMS_OUTPUT.PUT_LINE('Largest number is ' || a);
+    ELSIF b > a AND b > c THEN
+        DBMS_OUTPUT.PUT_LINE('Largest number is ' || b);
+    ELSE
+        DBMS_OUTPUT.PUT_LINE('Largest number is ' || c);
+    END IF;
+END;
+
+
+```
+
+## Output
+
+
+
+
+<img width="365" height="109" alt="644180764-ef21b32e-ad9f-43e1-a2ce-49fa52ef0736" src="https://github.com/user-attachments/assets/84147987-9a80-4748-8d6f-77b0b42615fc" />
+
+
+
 
 ## RESULT
 Thus, the PL/SQL programs using variables, conditionals, and loops were executed successfully.

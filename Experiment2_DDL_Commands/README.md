@@ -137,7 +137,7 @@ FROM Former_employees;
 
 
 
-```
+```sql
 -- INSERT INTO student_details(RollNo,Name,Gender,Subject,MARKS)
 VALUES(205,'Olivia Green','F',NULL,NULL),
 (207,'Liam Smith','M','Mathematic',85),
@@ -163,7 +163,7 @@ VALUES(205,'Olivia Green','F',NULL,NULL),
 
 
 
-```
+```sql
 -- ALTER TABLE Student_details ADD MobileNumber NUMBER;
 ALTER TABLE Student_details ADD Address VARCHAR(100);
 
@@ -185,7 +185,7 @@ ALTER TABLE Student_details ADD Address VARCHAR(100);
 
 
 
-```
+```sql
 -- CREATE TABLE item(
     item_id TEXT primary KEY,
     item_desc TEXT NOT NULL,
@@ -213,7 +213,7 @@ ALTER TABLE Student_details ADD Address VARCHAR(100);
 
 
 
-```
+```sql
 -- ALTER TABLE customer
 RENAME COLUMN city TO location;
 
@@ -235,7 +235,7 @@ RENAME COLUMN city TO location;
 
 
 
-```
+```sql
 -- INSERT INTO Products(ProductID,Name,Category)
 VALUES (104,'Tablet','Electronics');
 
@@ -258,7 +258,7 @@ VALUES (104,'Tablet','Electronics');
 
 
 
-```
+```sql
 -- CREATE TABLE item(
   item_id TEXT PRIMARY KEY,
   item_desc TEXT NOT NULL,
@@ -286,7 +286,7 @@ VALUES (104,'Tablet','Electronics');
 
 
 
-```
+```sql
 ---CREATE TABLE Tasks(
     TaskID INTEGER,
     TaskName TEXT,
@@ -311,7 +311,7 @@ VALUES (104,'Tablet','Electronics');
 
 
 
-```
+```sql
 -- CREATE TABLE Department(
  DepartmentID INTEGER PRIMARY KEY,
  DepartmentName TEXT UNIQUE NOT NULL,
@@ -337,7 +337,7 @@ VALUES (104,'Tablet','Electronics');
 
 
 
-```
+```sql
 -- CREATE TABLE Bonuses(
      BonusID INTEGER PRIMARY KEY,
      EmployeeID INTEGER,
